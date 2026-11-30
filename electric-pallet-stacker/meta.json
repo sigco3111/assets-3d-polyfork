@@ -1,0 +1,15 @@
+{
+ "name": "Electric Pallet Stacker",
+ "slug": "electric-pallet-stacker",
+ "zip": "electric-pallet-stacker.zip",
+ "file": "electric-pallet-stacker/electric-pallet-stacker.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/electric-pallet-stacker-5d9e8a",
+ "license": "CC-BY 4.0",
+ "attr": "Electric Pallet Stacker by Polyfork (https://polyfork.dev/asset/electric-pallet-stacker-5d9e8a), CC BY 4.0",
+ "date": "2026-11-30",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
