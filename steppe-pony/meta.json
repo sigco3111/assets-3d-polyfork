@@ -1,0 +1,15 @@
+{
+ "name": "Steppe Pony",
+ "slug": "steppe-pony",
+ "zip": "steppe-pony.zip",
+ "file": "steppe-pony/steppe-pony.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/steppe-pony-5fd104",
+ "license": "CC-BY 4.0",
+ "attr": "Steppe Pony by Polyfork (https://polyfork.dev/asset/steppe-pony-5fd104), CC BY 4.0",
+ "date": "2026-12-02",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
