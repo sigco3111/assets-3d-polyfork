@@ -1,0 +1,15 @@
+{
+ "name": "Potter's Wheel",
+ "slug": "potter-s-wheel",
+ "zip": "potter-s-wheel.zip",
+ "file": "potter-s-wheel/potter-s-wheel.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/potter-s-wheel-5dde3a",
+ "license": "CC-BY 4.0",
+ "attr": "Potter's Wheel by Polyfork (https://polyfork.dev/asset/potter-s-wheel-5dde3a), CC BY 4.0",
+ "date": "2026-12-05",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
