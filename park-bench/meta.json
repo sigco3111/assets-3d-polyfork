@@ -1,0 +1,15 @@
+{
+ "name": "Park Bench",
+ "slug": "park-bench",
+ "zip": "park-bench.zip",
+ "file": "park-bench/park-bench.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/park-bench-3059dc",
+ "license": "CC-BY 4.0",
+ "attr": "Park Bench by Polyfork (https://polyfork.dev/asset/park-bench-3059dc), CC BY 4.0",
+ "date": "2026-12-05",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
