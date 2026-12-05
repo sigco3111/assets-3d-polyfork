@@ -1,0 +1,15 @@
+{
+ "name": "Makeup Table",
+ "slug": "makeup-table",
+ "zip": "makeup-table.zip",
+ "file": "makeup-table/makeup-table.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/makeup-table-9d92a0",
+ "license": "CC-BY 4.0",
+ "attr": "Makeup Table by Polyfork (https://polyfork.dev/asset/makeup-table-9d92a0), CC BY 4.0",
+ "date": "2026-12-06",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
