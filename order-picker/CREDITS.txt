@@ -1,0 +1,5 @@
+Order picker
+제작자: Polyfork
+출처: https://polyfork.dev/asset/order-picker-base
+라이선스: CC-BY 4.0
+표기: Order picker by Polyfork (https://polyfork.dev/asset/order-picker-base), CC BY 4.0
