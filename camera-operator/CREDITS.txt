@@ -1,0 +1,5 @@
+Camera operator
+제작자: Polyfork
+출처: https://polyfork.dev/asset/camera-operator-base
+라이선스: CC-BY 4.0
+표기: Camera operator by Polyfork (https://polyfork.dev/asset/camera-operator-base), CC BY 4.0
