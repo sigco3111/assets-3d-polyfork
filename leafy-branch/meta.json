@@ -1,0 +1,15 @@
+{
+ "name": "Leafy Branch",
+ "slug": "leafy-branch",
+ "zip": "leafy-branch.zip",
+ "file": "leafy-branch/leafy-branch.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/leafy-branch-627a55",
+ "license": "CC-BY 4.0",
+ "attr": "Leafy Branch by Polyfork (https://polyfork.dev/asset/leafy-branch-627a55), CC BY 4.0",
+ "date": "2026-12-13",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
