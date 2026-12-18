@@ -1,0 +1,15 @@
+{
+ "name": "Arc Floor Lamp",
+ "slug": "arc-floor-lamp",
+ "zip": "arc-floor-lamp.zip",
+ "file": "arc-floor-lamp/arc-floor-lamp.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/arc-floor-lamp-fa0b5f",
+ "license": "CC-BY 4.0",
+ "attr": "Arc Floor Lamp by Polyfork (https://polyfork.dev/asset/arc-floor-lamp-fa0b5f), CC BY 4.0",
+ "date": "2026-12-19",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
