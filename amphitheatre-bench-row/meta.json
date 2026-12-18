@@ -1,0 +1,15 @@
+{
+ "name": "Amphitheatre Bench Row",
+ "slug": "amphitheatre-bench-row",
+ "zip": "amphitheatre-bench-row.zip",
+ "file": "amphitheatre-bench-row/amphitheatre-bench-row.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/amphitheatre-bench-row-d72422",
+ "license": "CC-BY 4.0",
+ "attr": "Amphitheatre Bench Row by Polyfork (https://polyfork.dev/asset/amphitheatre-bench-row-d72422), CC BY 4.0",
+ "date": "2026-12-18",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
