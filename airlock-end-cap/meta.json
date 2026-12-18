@@ -1,0 +1,15 @@
+{
+ "name": "Airlock End Cap",
+ "slug": "airlock-end-cap",
+ "zip": "airlock-end-cap.zip",
+ "file": "airlock-end-cap/airlock-end-cap.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/airlock-end-cap-acee1d",
+ "license": "CC-BY 4.0",
+ "attr": "Airlock End Cap by Polyfork (https://polyfork.dev/asset/airlock-end-cap-acee1d), CC BY 4.0",
+ "date": "2026-12-18",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
