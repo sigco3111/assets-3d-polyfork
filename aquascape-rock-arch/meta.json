@@ -1,0 +1,15 @@
+{
+ "name": "Aquascape Rock Arch",
+ "slug": "aquascape-rock-arch",
+ "zip": "aquascape-rock-arch.zip",
+ "file": "aquascape-rock-arch/aquascape-rock-arch.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/aquascape-rock-arch-48bf5e",
+ "license": "CC-BY 4.0",
+ "attr": "Aquascape Rock Arch by Polyfork (https://polyfork.dev/asset/aquascape-rock-arch-48bf5e), CC BY 4.0",
+ "date": "2026-12-19",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
