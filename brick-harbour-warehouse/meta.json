@@ -1,0 +1,15 @@
+{
+ "name": "Brick Harbour Warehouse",
+ "slug": "brick-harbour-warehouse",
+ "zip": "brick-harbour-warehouse.zip",
+ "file": "brick-harbour-warehouse/brick-harbour-warehouse.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/brick-harbour-warehouse-ff7929",
+ "license": "CC-BY 4.0",
+ "attr": "Brick Harbour Warehouse by Polyfork (https://polyfork.dev/asset/brick-harbour-warehouse-ff7929), CC BY 4.0",
+ "date": "2026-12-18",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
