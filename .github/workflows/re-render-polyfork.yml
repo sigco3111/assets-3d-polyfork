@@ -1,0 +1,21 @@
+name: re-render-polyfork
+on:
+  push:
+    paths:
+      - triggers/polyfork-rerender.txt
+  workflow_dispatch: {}
+concurrency:
+  group: polyfork-collect
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: rerender
+        run: |
+          pip install numpy matplotlib pillow
+          python3 tools/rerender_polyfork.py
