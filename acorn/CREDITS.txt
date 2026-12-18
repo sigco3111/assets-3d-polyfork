@@ -1,0 +1,5 @@
+Acorn
+제작자: Polyfork
+출처: https://polyfork.dev/asset/acorn-6b2dd9
+라이선스: CC-BY 4.0
+표기: Acorn by Polyfork (https://polyfork.dev/asset/acorn-6b2dd9), CC BY 4.0
