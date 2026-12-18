@@ -1,0 +1,5 @@
+Ant queen
+제작자: Polyfork
+출처: https://polyfork.dev/asset/ant-queen-base
+라이선스: CC-BY 4.0
+표기: Ant queen by Polyfork (https://polyfork.dev/asset/ant-queen-base), CC BY 4.0
