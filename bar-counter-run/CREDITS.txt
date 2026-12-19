@@ -1,0 +1,5 @@
+Bar Counter Run
+제작자: Polyfork
+출처: https://polyfork.dev/asset/bar-counter-run-ab3b08
+라이선스: CC-BY 4.0
+표기: Bar Counter Run by Polyfork (https://polyfork.dev/asset/bar-counter-run-ab3b08), CC BY 4.0
