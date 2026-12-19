@@ -1,0 +1,15 @@
+{
+ "name": "Bare Mountain Rowan",
+ "slug": "bare-mountain-rowan",
+ "zip": "bare-mountain-rowan.zip",
+ "file": "bare-mountain-rowan/bare-mountain-rowan.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/bare-mountain-rowan-10e72e",
+ "license": "CC-BY 4.0",
+ "attr": "Bare Mountain Rowan by Polyfork (https://polyfork.dev/asset/bare-mountain-rowan-10e72e), CC BY 4.0",
+ "date": "2026-12-20",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
