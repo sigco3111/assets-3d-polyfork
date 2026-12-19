@@ -1,0 +1,5 @@
+ATM Terminal
+제작자: Polyfork
+출처: https://polyfork.dev/asset/atm-terminal-3b84f5
+라이선스: CC-BY 4.0
+표기: ATM Terminal by Polyfork (https://polyfork.dev/asset/atm-terminal-3b84f5), CC BY 4.0
