@@ -1,0 +1,5 @@
+Automatic Card Shuffler
+제작자: Polyfork
+출처: https://polyfork.dev/asset/automatic-card-shuffler-441610
+라이선스: CC-BY 4.0
+표기: Automatic Card Shuffler by Polyfork (https://polyfork.dev/asset/automatic-card-shuffler-441610), CC BY 4.0
