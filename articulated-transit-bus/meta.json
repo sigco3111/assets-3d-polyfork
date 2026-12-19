@@ -1,0 +1,15 @@
+{
+ "name": "Articulated Transit Bus",
+ "slug": "articulated-transit-bus",
+ "zip": "articulated-transit-bus.zip",
+ "file": "articulated-transit-bus/articulated-transit-bus.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/articulated-transit-bus-6be725",
+ "license": "CC-BY 4.0",
+ "attr": "Articulated Transit Bus by Polyfork (https://polyfork.dev/asset/articulated-transit-bus-6be725), CC BY 4.0",
+ "date": "2026-12-19",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
