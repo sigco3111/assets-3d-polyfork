@@ -4,3 +4,5 @@ tree-stump-00f3bf seeded
 shipping-label-printer-ba8a6a seeded
 fire-arena-e2e3ef seeded
 iron-standing-brazier-89d117 seeded
+arthropleura-base glb-size-5279280
+arthropleura-giant-millipede-7ade0b glb-size-5279280
