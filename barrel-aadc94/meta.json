@@ -1,0 +1,15 @@
+{
+ "name": "Barrel (aadc94)",
+ "slug": "barrel-aadc94",
+ "zip": "barrel-aadc94.zip",
+ "file": "barrel-aadc94/barrel-aadc94.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/barrel-aadc94",
+ "license": "CC-BY 4.0",
+ "attr": "Barrel by Polyfork (https://polyfork.dev/asset/barrel-aadc94), CC BY 4.0",
+ "date": "2026-12-20",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
