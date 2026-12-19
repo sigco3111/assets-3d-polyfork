@@ -1,0 +1,15 @@
+{
+ "name": "Avalanche Gas Exploder",
+ "slug": "avalanche-gas-exploder",
+ "zip": "avalanche-gas-exploder.zip",
+ "file": "avalanche-gas-exploder/avalanche-gas-exploder.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/avalanche-gas-exploder-78b46f",
+ "license": "CC-BY 4.0",
+ "attr": "Avalanche Gas Exploder by Polyfork (https://polyfork.dev/asset/avalanche-gas-exploder-78b46f), CC BY 4.0",
+ "date": "2026-12-19",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
