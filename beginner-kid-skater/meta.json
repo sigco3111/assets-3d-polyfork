@@ -1,0 +1,15 @@
+{
+ "name": "Beginner Kid Skater",
+ "slug": "beginner-kid-skater",
+ "zip": "beginner-kid-skater.zip",
+ "file": "beginner-kid-skater/beginner-kid-skater.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/beginner-kid-skater-1ad8ab",
+ "license": "CC-BY 4.0",
+ "attr": "Beginner Kid Skater by Polyfork (https://polyfork.dev/asset/beginner-kid-skater-1ad8ab), CC BY 4.0",
+ "date": "2026-12-20",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
