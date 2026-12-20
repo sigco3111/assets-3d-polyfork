@@ -1,0 +1,15 @@
+{
+ "name": "Boardwalk Deck Run",
+ "slug": "boardwalk-deck-run",
+ "zip": "boardwalk-deck-run.zip",
+ "file": "boardwalk-deck-run/boardwalk-deck-run.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/boardwalk-deck-run-c1f678",
+ "license": "CC-BY 4.0",
+ "attr": "Boardwalk Deck Run by Polyfork (https://polyfork.dev/asset/boardwalk-deck-run-c1f678), CC BY 4.0",
+ "date": "2026-12-20",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
