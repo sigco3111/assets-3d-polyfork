@@ -1,0 +1,15 @@
+{
+ "name": "Blackjack Table",
+ "slug": "blackjack-table",
+ "zip": "blackjack-table.zip",
+ "file": "blackjack-table/blackjack-table.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/blackjack-table-6794fe",
+ "license": "CC-BY 4.0",
+ "attr": "Blackjack Table by Polyfork (https://polyfork.dev/asset/blackjack-table-6794fe), CC BY 4.0",
+ "date": "2026-12-20",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
