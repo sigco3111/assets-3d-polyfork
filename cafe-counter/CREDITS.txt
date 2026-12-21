@@ -1,0 +1,5 @@
+Cafe Counter
+제작자: Polyfork
+출처: https://polyfork.dev/asset/cafe-counter-d8b226
+라이선스: CC-BY 4.0
+표기: Cafe Counter by Polyfork (https://polyfork.dev/asset/cafe-counter-d8b226), CC BY 4.0
