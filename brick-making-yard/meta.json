@@ -1,0 +1,15 @@
+{
+ "name": "Brick-Making Yard",
+ "slug": "brick-making-yard",
+ "zip": "brick-making-yard.zip",
+ "file": "brick-making-yard/brick-making-yard.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/brick-making-yard-be1f62",
+ "license": "CC-BY 4.0",
+ "attr": "Brick-Making Yard by Polyfork (https://polyfork.dev/asset/brick-making-yard-be1f62), CC BY 4.0",
+ "date": "2026-12-21",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
