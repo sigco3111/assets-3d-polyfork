@@ -1,0 +1,15 @@
+{
+ "name": "Campus Bike Rack",
+ "slug": "campus-bike-rack",
+ "zip": "campus-bike-rack.zip",
+ "file": "campus-bike-rack/campus-bike-rack.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/campus-bike-rack-386d4d",
+ "license": "CC-BY 4.0",
+ "attr": "Campus Bike Rack by Polyfork (https://polyfork.dev/asset/campus-bike-rack-386d4d), CC BY 4.0",
+ "date": "2026-12-23",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
