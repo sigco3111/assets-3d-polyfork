@@ -1,0 +1,5 @@
+Car Park Ticket Machine
+제작자: Polyfork
+출처: https://polyfork.dev/asset/car-park-ticket-machine-da280e
+라이선스: CC-BY 4.0
+표기: Car Park Ticket Machine by Polyfork (https://polyfork.dev/asset/car-park-ticket-machine-da280e), CC BY 4.0
