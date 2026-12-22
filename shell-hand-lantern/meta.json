@@ -1,0 +1,15 @@
+{
+ "name": "Shell Hand Lantern",
+ "slug": "shell-hand-lantern",
+ "zip": "shell-hand-lantern.zip",
+ "file": "shell-hand-lantern/shell-hand-lantern.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/shell-hand-lantern-6bceba",
+ "license": "CC-BY 4.0",
+ "attr": "Shell Hand Lantern by Polyfork (https://polyfork.dev/asset/shell-hand-lantern-6bceba), CC BY 4.0",
+ "date": "2026-12-23",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
