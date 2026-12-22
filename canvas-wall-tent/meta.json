@@ -1,0 +1,15 @@
+{
+ "name": "Canvas Wall Tent",
+ "slug": "canvas-wall-tent",
+ "zip": "canvas-wall-tent.zip",
+ "file": "canvas-wall-tent/canvas-wall-tent.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/canvas-wall-tent-de8a04",
+ "license": "CC-BY 4.0",
+ "attr": "Canvas Wall Tent by Polyfork (https://polyfork.dev/asset/canvas-wall-tent-de8a04), CC BY 4.0",
+ "date": "2026-12-23",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
