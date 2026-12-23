@@ -1,0 +1,5 @@
+Cargo Loader
+제작자: Polyfork
+출처: https://polyfork.dev/asset/cargo-loader-a3da44
+라이선스: CC-BY 4.0
+표기: Cargo Loader by Polyfork (https://polyfork.dev/asset/cargo-loader-a3da44), CC BY 4.0
