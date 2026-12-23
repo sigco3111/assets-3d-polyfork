@@ -1,0 +1,5 @@
+Cash Counting Machine
+제작자: Polyfork
+출처: https://polyfork.dev/asset/cash-counting-machine-1f6eca
+라이선스: CC-BY 4.0
+표기: Cash Counting Machine by Polyfork (https://polyfork.dev/asset/cash-counting-machine-1f6eca), CC BY 4.0
