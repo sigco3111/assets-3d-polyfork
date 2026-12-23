@@ -1,0 +1,5 @@
+Cargo Forklift
+제작자: Polyfork
+출처: https://polyfork.dev/asset/cargo-forklift-91f591
+라이선스: CC-BY 4.0
+표기: Cargo Forklift by Polyfork (https://polyfork.dev/asset/cargo-forklift-91f591), CC BY 4.0
