@@ -1,0 +1,15 @@
+{
+ "name": "Ceiling Bay Module",
+ "slug": "ceiling-bay-module",
+ "zip": "ceiling-bay-module.zip",
+ "file": "ceiling-bay-module/ceiling-bay-module.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/ceiling-bay-module-9c0661",
+ "license": "CC-BY 4.0",
+ "attr": "Ceiling Bay Module by Polyfork (https://polyfork.dev/asset/ceiling-bay-module-9c0661), CC BY 4.0",
+ "date": "2026-12-24",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
