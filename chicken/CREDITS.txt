@@ -1,0 +1,5 @@
+Chicken
+제작자: Polyfork
+출처: https://polyfork.dev/asset/chicken-base
+라이선스: CC-BY 4.0
+표기: Chicken by Polyfork (https://polyfork.dev/asset/chicken-base), CC BY 4.0
