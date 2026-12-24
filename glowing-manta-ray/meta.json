@@ -1,0 +1,15 @@
+{
+ "name": "Glowing manta ray",
+ "slug": "glowing-manta-ray",
+ "zip": "glowing-manta-ray.zip",
+ "file": "glowing-manta-ray/glowing-manta-ray.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/glowing-manta-ray-base",
+ "license": "CC-BY 4.0",
+ "attr": "Glowing manta ray by Polyfork (https://polyfork.dev/asset/glowing-manta-ray-base), CC BY 4.0",
+ "date": "2026-12-25",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
