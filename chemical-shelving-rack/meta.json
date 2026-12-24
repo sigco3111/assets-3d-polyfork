@@ -1,0 +1,15 @@
+{
+ "name": "Chemical Shelving Rack",
+ "slug": "chemical-shelving-rack",
+ "zip": "chemical-shelving-rack.zip",
+ "file": "chemical-shelving-rack/chemical-shelving-rack.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/chemical-shelving-rack-3a188c",
+ "license": "CC-BY 4.0",
+ "attr": "Chemical Shelving Rack by Polyfork (https://polyfork.dev/asset/chemical-shelving-rack-3a188c), CC BY 4.0",
+ "date": "2026-12-25",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
