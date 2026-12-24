@@ -1,0 +1,15 @@
+{
+ "name": "Chest Padlock",
+ "slug": "chest-padlock",
+ "zip": "chest-padlock.zip",
+ "file": "chest-padlock/chest-padlock.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/chest-padlock-7dc32e",
+ "license": "CC-BY 4.0",
+ "attr": "Chest Padlock by Polyfork (https://polyfork.dev/asset/chest-padlock-7dc32e), CC BY 4.0",
+ "date": "2026-12-25",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
