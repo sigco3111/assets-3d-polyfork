@@ -1,0 +1,5 @@
+Centrifuge
+제작자: Polyfork
+출처: https://polyfork.dev/asset/centrifuge-benchtop-b76ef2
+라이선스: CC-BY 4.0
+표기: Centrifuge by Polyfork (https://polyfork.dev/asset/centrifuge-benchtop-b76ef2), CC BY 4.0
