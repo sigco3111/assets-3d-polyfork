@@ -1,0 +1,15 @@
+{
+ "name": "Transatlantic Ocean Liner",
+ "slug": "transatlantic-ocean-liner",
+ "zip": "transatlantic-ocean-liner.zip",
+ "file": "transatlantic-ocean-liner/transatlantic-ocean-liner.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/transatlantic-ocean-liner-bb34cd",
+ "license": "CC-BY 4.0",
+ "attr": "Transatlantic Ocean Liner by Polyfork (https://polyfork.dev/asset/transatlantic-ocean-liner-bb34cd), CC BY 4.0",
+ "date": "2026-12-25",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
