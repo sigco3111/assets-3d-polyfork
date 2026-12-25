@@ -1,0 +1,15 @@
+{
+ "name": "Chrome Arcology Transit Terrain",
+ "slug": "chrome-arcology-transit-terrain",
+ "zip": "chrome-arcology-transit-terrain.zip",
+ "file": "chrome-arcology-transit-terrain/chrome-arcology-transit-terrain.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/chrome-arcology-transit-terrain-6425be",
+ "license": "CC-BY 4.0",
+ "attr": "Chrome Arcology Transit Terrain by Polyfork (https://polyfork.dev/asset/chrome-arcology-transit-terrain-6425be), CC BY 4.0",
+ "date": "2026-12-25",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
