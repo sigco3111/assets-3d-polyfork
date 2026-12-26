@@ -1,0 +1,5 @@
+Capybara
+제작자: Polyfork
+출처: https://polyfork.dev/asset/capybara-base
+라이선스: CC-BY 4.0
+표기: Capybara by Polyfork (https://polyfork.dev/asset/capybara-base), CC BY 4.0
