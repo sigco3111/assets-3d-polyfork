@@ -1,0 +1,15 @@
+{
+ "name": "Colour Swatch Picker",
+ "slug": "colour-swatch-picker",
+ "zip": "colour-swatch-picker.zip",
+ "file": "colour-swatch-picker/colour-swatch-picker.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/colour-swatch-picker-118762",
+ "license": "CC-BY 4.0",
+ "attr": "Colour Swatch Picker by Polyfork (https://polyfork.dev/asset/colour-swatch-picker-118762), CC BY 4.0",
+ "date": "2026-12-27",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}

@@ -1,0 +1,5 @@
+Colour Swatch Picker
+제작자: Polyfork
+출처: https://polyfork.dev/asset/colour-swatch-picker-118762
+라이선스: CC-BY 4.0
+표기: Colour Swatch Picker by Polyfork (https://polyfork.dev/asset/colour-swatch-picker-118762), CC BY 4.0
