@@ -1,0 +1,15 @@
+{
+ "name": "Colonial House",
+ "slug": "colonial-house",
+ "zip": "colonial-house.zip",
+ "file": "colonial-house/colonial-house.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/colonial-house-d6f8fd",
+ "license": "CC-BY 4.0",
+ "attr": "Colonial House by Polyfork (https://polyfork.dev/asset/colonial-house-d6f8fd), CC BY 4.0",
+ "date": "2026-12-27",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
