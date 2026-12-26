@@ -1,0 +1,15 @@
+{
+ "name": "Clothes Line",
+ "slug": "clothes-line",
+ "zip": "clothes-line.zip",
+ "file": "clothes-line/clothes-line.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/clothes-line-ee47e4",
+ "license": "CC-BY 4.0",
+ "attr": "Clothes Line by Polyfork (https://polyfork.dev/asset/clothes-line-ee47e4), CC BY 4.0",
+ "date": "2026-12-26",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
