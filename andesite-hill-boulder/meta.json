@@ -1,0 +1,15 @@
+{
+ "name": "Andesite Hill Boulder",
+ "slug": "andesite-hill-boulder",
+ "zip": "andesite-hill-boulder.zip",
+ "file": "andesite-hill-boulder/andesite-hill-boulder.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/andesite-hill-boulder-81148d",
+ "license": "CC-BY 4.0",
+ "attr": "Andesite Hill Boulder by Polyfork (https://polyfork.dev/asset/andesite-hill-boulder-81148d), CC BY 4.0",
+ "date": "2026-12-26",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
