@@ -1,0 +1,15 @@
+{
+ "name": "Concierge Guard Booth",
+ "slug": "concierge-guard-booth",
+ "zip": "concierge-guard-booth.zip",
+ "file": "concierge-guard-booth/concierge-guard-booth.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/concierge-guard-booth-8f0cc7",
+ "license": "CC-BY 4.0",
+ "attr": "Concierge Guard Booth by Polyfork (https://polyfork.dev/asset/concierge-guard-booth-8f0cc7), CC BY 4.0",
+ "date": "2026-12-28",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
