@@ -1,0 +1,15 @@
+{
+ "name": "Cairo man in a galabeya",
+ "slug": "cairo-man-in-a-galabeya",
+ "zip": "cairo-man-in-a-galabeya.zip",
+ "file": "cairo-man-in-a-galabeya/cairo-man-in-a-galabeya.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/cairo-man-in-a-galabeya-base",
+ "license": "CC-BY 4.0",
+ "attr": "Cairo man in a galabeya by Polyfork (https://polyfork.dev/asset/cairo-man-in-a-galabeya-base), CC BY 4.0",
+ "date": "2026-12-27",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
