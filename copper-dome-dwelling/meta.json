@@ -1,0 +1,15 @@
+{
+ "name": "Copper dome dwelling",
+ "slug": "copper-dome-dwelling",
+ "zip": "copper-dome-dwelling.zip",
+ "file": "copper-dome-dwelling/copper-dome-dwelling.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/copper-dome-dwelling-dc8848",
+ "license": "CC-BY 4.0",
+ "attr": "Copper dome dwelling by Polyfork (https://polyfork.dev/asset/copper-dome-dwelling-dc8848), CC BY 4.0",
+ "date": "2026-12-28",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
