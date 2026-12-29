@@ -1,0 +1,15 @@
+{
+ "name": "Berlin Gas Street Lamp",
+ "slug": "berlin-gas-street-lamp",
+ "zip": "berlin-gas-street-lamp.zip",
+ "file": "berlin-gas-street-lamp/berlin-gas-street-lamp.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/berlin-gas-street-lamp-567651",
+ "license": "CC-BY 4.0",
+ "attr": "Berlin Gas Street Lamp by Polyfork (https://polyfork.dev/asset/berlin-gas-street-lamp-567651), CC BY 4.0",
+ "date": "2026-12-29",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
