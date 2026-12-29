@@ -6,3 +6,4 @@ fire-arena-e2e3ef seeded
 iron-standing-brazier-89d117 seeded
 arthropleura-base glb-size-5279280
 arthropleura-giant-millipede-7ade0b glb-size-5279280
+cove-parrot-17850c glb-size-5333648
