@@ -1,0 +1,5 @@
+Cow
+제작자: Polyfork
+출처: https://polyfork.dev/asset/cow-base
+라이선스: CC-BY 4.0
+표기: Cow by Polyfork (https://polyfork.dev/asset/cow-base), CC BY 4.0
