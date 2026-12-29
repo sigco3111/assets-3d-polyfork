@@ -1,0 +1,15 @@
+{
+ "name": "Country Lane Tile",
+ "slug": "country-lane-tile",
+ "zip": "country-lane-tile.zip",
+ "file": "country-lane-tile/country-lane-tile.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/country-lane-tile-65e8ee",
+ "license": "CC-BY 4.0",
+ "attr": "Country Lane Tile by Polyfork (https://polyfork.dev/asset/country-lane-tile-65e8ee), CC BY 4.0",
+ "date": "2026-12-30",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
