@@ -1,0 +1,15 @@
+{
+ "name": "Country Station Building",
+ "slug": "country-station-building",
+ "zip": "country-station-building.zip",
+ "file": "country-station-building/country-station-building.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/country-station-building-2d8f5e",
+ "license": "CC-BY 4.0",
+ "attr": "Country Station Building by Polyfork (https://polyfork.dev/asset/country-station-building-2d8f5e), CC BY 4.0",
+ "date": "2026-12-30",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
