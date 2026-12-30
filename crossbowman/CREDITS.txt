@@ -1,0 +1,5 @@
+Crossbowman
+제작자: Polyfork
+출처: https://polyfork.dev/asset/crossbowman-base
+라이선스: CC-BY 4.0
+표기: Crossbowman by Polyfork (https://polyfork.dev/asset/crossbowman-base), CC BY 4.0
