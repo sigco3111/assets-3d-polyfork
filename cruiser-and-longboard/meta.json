@@ -1,0 +1,15 @@
+{
+ "name": "Cruiser and Longboard",
+ "slug": "cruiser-and-longboard",
+ "zip": "cruiser-and-longboard.zip",
+ "file": "cruiser-and-longboard/cruiser-and-longboard.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/cruiser-and-longboard-b3d081",
+ "license": "CC-BY 4.0",
+ "attr": "Cruiser and Longboard by Polyfork (https://polyfork.dev/asset/cruiser-and-longboard-b3d081), CC BY 4.0",
+ "date": "2027-01-01",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
