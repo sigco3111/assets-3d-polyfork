@@ -1,0 +1,15 @@
+{
+ "name": "Crown (a4a427)",
+ "slug": "crown-a4a427",
+ "zip": "crown-a4a427.zip",
+ "file": "crown-a4a427/crown-a4a427.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/crown-a4a427",
+ "license": "CC-BY 4.0",
+ "attr": "Crown by Polyfork (https://polyfork.dev/asset/crown-a4a427), CC BY 4.0",
+ "date": "2027-01-01",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
