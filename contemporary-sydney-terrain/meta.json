@@ -1,0 +1,15 @@
+{
+ "name": "Contemporary Sydney Terrain",
+ "slug": "contemporary-sydney-terrain",
+ "zip": "contemporary-sydney-terrain.zip",
+ "file": "contemporary-sydney-terrain/contemporary-sydney-terrain.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/contemporary-sydney-terrain-07e411",
+ "license": "CC-BY 4.0",
+ "attr": "Contemporary Sydney Terrain by Polyfork (https://polyfork.dev/asset/contemporary-sydney-terrain-07e411), CC BY 4.0",
+ "date": "2026-12-31",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
