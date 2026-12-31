@@ -1,0 +1,15 @@
+{
+ "name": "Chinese Money Plant",
+ "slug": "chinese-money-plant",
+ "zip": "chinese-money-plant.zip",
+ "file": "chinese-money-plant/chinese-money-plant.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/chinese-money-plant-88cc69",
+ "license": "CC-BY 4.0",
+ "attr": "Chinese Money Plant by Polyfork (https://polyfork.dev/asset/chinese-money-plant-88cc69), CC BY 4.0",
+ "date": "2026-12-31",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
