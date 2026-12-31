@@ -1,0 +1,15 @@
+{
+ "name": "Cube House Module",
+ "slug": "cube-house-module",
+ "zip": "cube-house-module.zip",
+ "file": "cube-house-module/cube-house-module.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/cube-house-module-a9b8e8",
+ "license": "CC-BY 4.0",
+ "attr": "Cube House Module by Polyfork (https://polyfork.dev/asset/cube-house-module-a9b8e8), CC BY 4.0",
+ "date": "2027-01-01",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
