@@ -1,0 +1,15 @@
+{
+ "name": "Crypt Grave Markers",
+ "slug": "crypt-grave-markers",
+ "zip": "crypt-grave-markers.zip",
+ "file": "crypt-grave-markers/crypt-grave-markers.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/crypt-grave-markers-8fd1ef",
+ "license": "CC-BY 4.0",
+ "attr": "Crypt Grave Markers by Polyfork (https://polyfork.dev/asset/crypt-grave-markers-8fd1ef), CC BY 4.0",
+ "date": "2027-01-01",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
