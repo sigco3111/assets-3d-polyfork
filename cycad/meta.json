@@ -1,0 +1,15 @@
+{
+ "name": "Cycad",
+ "slug": "cycad",
+ "zip": "cycad.zip",
+ "file": "cycad/cycad.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/cycad-05ad50",
+ "license": "CC-BY 4.0",
+ "attr": "Cycad by Polyfork (https://polyfork.dev/asset/cycad-05ad50), CC BY 4.0",
+ "date": "2027-01-02",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
