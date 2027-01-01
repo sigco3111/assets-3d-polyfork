@@ -1,0 +1,15 @@
+{
+ "name": "Chicago Hot Dog Stand",
+ "slug": "chicago-hot-dog-stand",
+ "zip": "chicago-hot-dog-stand.zip",
+ "file": "chicago-hot-dog-stand/chicago-hot-dog-stand.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/chicago-hot-dog-stand-e7740e",
+ "license": "CC-BY 4.0",
+ "attr": "Chicago Hot Dog Stand by Polyfork (https://polyfork.dev/asset/chicago-hot-dog-stand-e7740e), CC BY 4.0",
+ "date": "2027-01-01",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
