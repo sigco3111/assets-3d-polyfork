@@ -1,0 +1,15 @@
+{
+ "name": "Chicago Brick Two-Flat",
+ "slug": "chicago-brick-two-flat",
+ "zip": "chicago-brick-two-flat.zip",
+ "file": "chicago-brick-two-flat/chicago-brick-two-flat.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/chicago-brick-two-flat-fbd83a",
+ "license": "CC-BY 4.0",
+ "attr": "Chicago Brick Two-Flat by Polyfork (https://polyfork.dev/asset/chicago-brick-two-flat-fbd83a), CC BY 4.0",
+ "date": "2027-01-01",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
