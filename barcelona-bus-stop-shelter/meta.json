@@ -1,0 +1,15 @@
+{
+ "name": "Barcelona Bus Stop Shelter",
+ "slug": "barcelona-bus-stop-shelter",
+ "zip": "barcelona-bus-stop-shelter.zip",
+ "file": "barcelona-bus-stop-shelter/barcelona-bus-stop-shelter.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/barcelona-bus-stop-shelter-8e5eef",
+ "license": "CC-BY 4.0",
+ "attr": "Barcelona Bus Stop Shelter by Polyfork (https://polyfork.dev/asset/barcelona-bus-stop-shelter-8e5eef), CC BY 4.0",
+ "date": "2027-01-01",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
