@@ -1,0 +1,15 @@
+{
+ "name": "Device Disassembly Fixture",
+ "slug": "device-disassembly-fixture",
+ "zip": "device-disassembly-fixture.zip",
+ "file": "device-disassembly-fixture/device-disassembly-fixture.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/device-disassembly-fixture-24f94f",
+ "license": "CC-BY 4.0",
+ "attr": "Device Disassembly Fixture by Polyfork (https://polyfork.dev/asset/device-disassembly-fixture-24f94f), CC BY 4.0",
+ "date": "2027-01-03",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
