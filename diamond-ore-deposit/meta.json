@@ -1,0 +1,15 @@
+{
+ "name": "Diamond Ore Deposit",
+ "slug": "diamond-ore-deposit",
+ "zip": "diamond-ore-deposit.zip",
+ "file": "diamond-ore-deposit/diamond-ore-deposit.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/diamond-ore-deposit-4dafd4",
+ "license": "CC-BY 4.0",
+ "attr": "Diamond Ore Deposit by Polyfork (https://polyfork.dev/asset/diamond-ore-deposit-4dafd4), CC BY 4.0",
+ "date": "2027-01-03",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
