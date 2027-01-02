@@ -1,0 +1,15 @@
+{
+ "name": "Desk Phone Handset",
+ "slug": "desk-phone-handset",
+ "zip": "desk-phone-handset.zip",
+ "file": "desk-phone-handset/desk-phone-handset.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/righthand-item-cf3cdf",
+ "license": "CC-BY 4.0",
+ "attr": "Desk Phone Handset by Polyfork (https://polyfork.dev/asset/righthand-item-cf3cdf), CC BY 4.0",
+ "date": "2027-01-03",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
