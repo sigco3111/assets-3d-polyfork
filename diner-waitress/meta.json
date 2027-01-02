@@ -1,0 +1,15 @@
+{
+ "name": "Diner Waitress",
+ "slug": "diner-waitress",
+ "zip": "diner-waitress.zip",
+ "file": "diner-waitress/diner-waitress.zip",
+ "author": "Polyfork",
+ "url": "https://polyfork.dev/asset/diner-waitress-60f6a1",
+ "license": "CC-BY 4.0",
+ "attr": "Diner Waitress by Polyfork (https://polyfork.dev/asset/diner-waitress-60f6a1), CC BY 4.0",
+ "date": "2027-01-03",
+ "tags": "3d,polyfork,lowpoly",
+ "notes": "Polyfork 무료 모델, 메시(GLB)는 CC BY 4.0 선택 (https://polyfork.dev/licensing 확인); 미리보기는 GLB 를 러너에서 정점 색상까지 반영해 직접 렌더; 자동 수집",
+ "preview": "preview.png",
+ "kind": "3D 모델"
+}
