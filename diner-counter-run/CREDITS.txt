@@ -1,0 +1,5 @@
+Diner Counter Run
+제작자: Polyfork
+출처: https://polyfork.dev/asset/diner-counter-run-d15517
+라이선스: CC-BY 4.0
+표기: Diner Counter Run by Polyfork (https://polyfork.dev/asset/diner-counter-run-d15517), CC BY 4.0
